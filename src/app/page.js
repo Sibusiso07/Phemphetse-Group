@@ -9,7 +9,7 @@ export default function Home() {
         "Trusted Professionals in Electrical Solutions",
       image:
         "https://www.greenbuildingafrica.co.za/wp-content/uploads/2022/04/power-and-substation.jpeg",
-      link: "/Electrical",
+      link: "/electrical",
     },
     {
       name: "Academy",
@@ -17,7 +17,7 @@ export default function Home() {
         "Where Dreamers Rise",
       image:
         "https://www.phemphetsegroup.co.za/images/20240109_115138.jpg",
-      link: "/Academy",
+      link: "/academy",
     },
     {
       name: "Plant Hire",
@@ -25,7 +25,7 @@ export default function Home() {
         "Hiring out equipment for plant and industrial operations.",
       image:
         "https://inductoserve.co.za/wp-content/uploads/2020/12/Layer-16-1080x663-1.jpg",
-      link: "/Plant-hire",
+      link: "/plant-hire",
     },
   ];
 
